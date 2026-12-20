@@ -49,7 +49,7 @@ print(graph.schema)
 
 
 chain=GraphCypherQAChain.from_llm(graph=graph,llm=llm,verbose=True,allow_dangerous_requests=True,)
-response=chain.invoke({"query":"Who was the director of the movie Casino"})
+response=chain.invoke({"query":"How many artists are there?"})
 response1=chain.invoke({"query":"How many movies has Tom Hanks acted in"})
 print(f"RESPONSE: {response}\n")
 print(f"RESPONSE1: {response1}")
